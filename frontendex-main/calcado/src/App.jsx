@@ -1,0 +1,30 @@
+import './App.css'
+import Topo from './components/Topo';
+import Capa from '.components/Capa';
+import Produtos from './componentes/Produtos;';
+import Colecoes from './componentes/Colecoes';
+import Footer from './components/Footer';
+
+function App() {
+
+  return (
+    <>
+    <header>
+      <Topo />
+    </header>
+    <main>
+      <Capa />
+      <section>
+        <Produtos />
+      </section>
+      <section>
+        <Colecoes />
+      </section>
+    </main>
+
+    <Footer />
+    </>
+  )
+}
+
+export default App
